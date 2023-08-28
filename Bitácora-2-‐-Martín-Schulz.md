@@ -1,1 +1,11 @@
-a
+# Bitácora 2 (23/08/23)
+## Actividades realizadas
+En esta capacitación, comenzamos con una presentación sobre noticias sobre los desafíos de mejorar la equidad del uso de IAs en la medicina. Se generó un debate interesante sobre cómo se podría mejorar esto, cuáles son los principales desafíos y se comentaron varios ejemplos sobre aplicaciones ya existentes de la IA en la salud. 
+
+Tras esto, pasamos a la presentación sobre los programas a usar para comunicarse con el Duckiebot, traspasarle archivos y así poder programarlo para las actividades durante el desarrollo del proyecto. Habiendo entendido lo básico, fuimos en grupo a conectarnos mediante el computador al Duckiebot, donde se fue siguiendo el tutorial presentado y así se comprendieron las principales funciones a las que se puede acceder con este, concluyendo con lograr la conexión mediante Wi-Fi, para así no necesitar del cable Ethernet para los propósitos que necesitemos.
+## Conceptos clave y aprendizajes
+Lo principal que se aprendió fue como se realiza la comunicación con el robot, entendimos los principales comandos que se usan para lograr la conexión Wi-Fi. El poder aplicar estos conceptos sirvió para aclarar dudas y aterrizar la teoría directamente a las aplicaciones. Además, comprendimos como funciona ROS, con unos ejemplos bastante buenos, pudiendo así profundizar algo más sobre lo que ocurre dentro del Duckiebot.
+## Principales dificultades
+Fue posible lograr todas las actividades solicitadas, aunque fue algo complejo en ciertos momentos. El principal problema que afrontamos como grupo fue el hecho de que el computador que usamos no tenía puerto Ethernet, por lo que hubo que usar un adaptador que nos proporcionaron, el cual se desconectaba de repente, causando que hubiera que repetir la conexión.
+
+El hecho de trabajar con un Notebook de Windows, fue un desafío dado que este sistema no funcionaba como los de los demás, causando que en muchos aspectos no nos pudieran ayudar tan fácilmente. Finalmente se logró trabajar con MobaXterm, aunque a un ritmo algo más lento a los demás debido a los temas del adaptador, concluyendo que tal vez sea prudente instalar Ubuntu para un desarrollo más efectivo de las siguientes actividades.
