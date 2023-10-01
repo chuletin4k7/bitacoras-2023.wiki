@@ -1,1 +1,13 @@
-a
+# Bitácora 6 (27/09/23)
+## Actividades realizadas
+La sexta capacitación tuvo como objetivo trabajar en la autonomía del Duckiebot. Inicialmente se nos presentó una noticia sobre los vehículos autónomos armados, y la tramitación de una ley para prohibirlos en cierta zona de Estados Unidos. Fue interesante notar lo sencillo que estaba siendo tomar vehículos autónomos diseñados para propósitos inofensivos y modificarlos para agregarles un arma. Se generó un buen debate tras esta presentación, que nos hizo reflexionar sobre como las leyes suelen ir desarrollandose mucho más lento de lo que la tecnología avanza.
+
+Tras esto, se nos hizo una presentación sobre la autonomía en la robótica, junto con los niveles y tipos de autonomía, para así presentarnos el desafío semanal, que consistió en aplicar lo aprendido para implementar un sistema de autonomía paralela de nivel 3 tal que al detectar un pato el Duckiebot automáticamente frenara, anulando los controles para avanzar del joystick, aunque aún permitiendo el poder retroceder en caso de que fuera necesario.
+## Conceptos clave y aprendizajes
+Se comprendieron los distintos tipos de autonomía, y los niveles de esta, junto con unos ejemplos en los que se aplicaron estos conceptos. También se profundizó en como se trabajan los tópicos de ROS, en este caso enfocados al Duckiebot, donde hubo que poner especial atención en a que tópico suscribirse y en cual publicar durante el desarrollo de la actividad.
+## Principales dificultades
+Inicialmente, nos detuvo el no haber publicado bien la distancia detectada por la cámara en la capacitación anterior, por lo que terminamos cambiando el código para que en vez de publicar un String, publicara un Point, con la posición en pixeles (x,y) del pato en la imagen, y la distancia z aproximada con los conceptos de visión 3D aplicados.
+
+Luego de esto, nos complicó el ir editando el template, dado que inicialmente intentamos hacerlo todo en el mismo código, luego se nos sugirió hacer un tercer archivo python para desarrollar esta parte. Tuvimos bastantes confusiones trabajando con los tópicos, y hubo que agregar cierto código al que nos introdujo un miembro del equipo capacitador, para poder tomar información de 2 tópicos al mismo tiempo, evitando problemas de comunicación. 
+
+Finalmente, logramos hacer gran parte del código, pero cuando se acabó el tiempo de la capacitación, aún quedaron ciertos errores en este, por lo que no fuimos capaces de probar si funcionaba el freno automático para evitar accidentes patunos. De todas formas, estos errores son de la parte final del código, por lo que no debería tomar mucho tiempo de trabajo en la capacitación próxima su término. Así, podremos hacer las pruebas necesarias y ajustar los parámetros que se requieran para el correcto funcionamiento de esta nueva función.
